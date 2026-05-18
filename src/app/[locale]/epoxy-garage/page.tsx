@@ -23,7 +23,7 @@ const copy = {
     heroHighlight: 'Grand Montréal.',
     heroSub: 'Plancher de garage professionnel installé en <strong>1 journée</strong>. Polyaspartique nouvelle génération — 2× plus résistant que l\'époxy, ne jaunit pas, garanti 15 ans.',
     ctaPrimary: 'Obtenir ma soumission gratuite',
-    ctaPhone: '514-824-8618',
+    ctaPhone: '450-800-1570',
     fixedPrice: 'Prix fixe tout inclus\u00a0· Zéro surprise\u00a0· Garantie 15 ans',
 
     urgency: 'Places limitées — Réservez votre estimé gratuit dès maintenant',
@@ -102,7 +102,7 @@ const copy = {
       { name: 'Richard Theriault',         city: 'Il y a 2 jours',    stars: 5, text: 'Belle job, bon service.' },
     ],
 
-    reviewsCtaPhone: '514-824-8618',
+    reviewsCtaPhone: '450-800-1570',
     reviewsCtaForm: 'Obtenir ma soumission',
 
     trustTitle: 'Zéro risque — 100% confiance',
@@ -131,7 +131,7 @@ const copy = {
     heroHighlight: 'Greater Montreal.',
     heroSub: 'Professional garage floor installed in <strong>1 day</strong>. Next-gen polyaspartic coating — 2× stronger than epoxy, no yellowing, 15-year warranty.',
     ctaPrimary: 'Get my free quote',
-    ctaPhone: '514-824-8618',
+    ctaPhone: '450-800-1570',
     fixedPrice: 'Fixed all-inclusive price\u00a0· No surprises\u00a0· 15-year warranty',
 
     urgency: 'Limited availability — Book your free estimate now',
@@ -210,7 +210,7 @@ const copy = {
       { name: 'Richard Theriault',         city: '2 days ago',  stars: 5, text: 'Great job, good service.' },
     ],
 
-    reviewsCtaPhone: '514-824-8618',
+    reviewsCtaPhone: '450-800-1570',
     reviewsCtaForm: 'Get my quote',
 
     trustTitle: 'Zero risk — 100% confidence',
@@ -362,7 +362,7 @@ export default function EpoxyGaragePage({ params }: { params: { locale: string }
               className="hidden sm:flex items-center gap-2 bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold px-4 py-2 rounded-xl text-sm transition-all">
               {c.ctaPrimary}
             </a>
-            <a href="tel:5148248618" onClick={trackCall}
+            <a href="tel:4508001570" onClick={trackCall}
               className="flex items-center gap-2 bg-primary hover:bg-red-700 text-white font-bold px-5 py-2.5 rounded-xl text-sm transition-all">
               <Phone weight="duotone" size={16} />
               {c.ctaPhone}
@@ -457,7 +457,7 @@ export default function EpoxyGaragePage({ params }: { params: { locale: string }
                 </form>
               )}
 
-              <a href="tel:5148248618" onClick={trackCall}
+              <a href="tel:4508001570" onClick={trackCall}
                 className="bg-white/8 hover:bg-white/15 border border-white/20 text-white font-semibold px-8 py-4 rounded-xl text-base transition-all inline-flex items-center justify-center gap-2">
                 <Phone weight="duotone" size={20} color="#DC2626" />
                 {c.ctaPhone}
@@ -797,7 +797,7 @@ export default function EpoxyGaragePage({ params }: { params: { locale: string }
               {c.reviewsCtaForm}
               <ArrowRight weight="bold" size={18} />
             </a>
-            <a href="tel:5148248618" onClick={trackCall}
+            <a href="tel:4508001570" onClick={trackCall}
               className="inline-flex items-center gap-2 bg-gray-100 hover:bg-gray-200 text-dark font-bold px-8 py-4 rounded-xl text-sm transition-all">
               <Phone weight="duotone" size={18} color="#DC2626" />
               {c.reviewsCtaPhone}
@@ -850,10 +850,10 @@ export default function EpoxyGaragePage({ params }: { params: { locale: string }
                 className="inline-flex items-center justify-center gap-2 bg-primary hover:bg-red-700 text-white font-black px-8 py-4 rounded-xl text-sm transition-all">
                 {c.ctaPrimary} <ArrowRight weight="bold" size={18} />
               </a>
-              <a href="tel:5148248618" onClick={trackCall}
+              <a href="tel:4508001570" onClick={trackCall}
                 className="inline-flex items-center justify-center gap-2 bg-gray-100 hover:bg-gray-200 text-dark font-bold px-8 py-4 rounded-xl text-sm transition-all">
                 <Phone weight="duotone" size={18} color="#DC2626" />
-                514-824-8618
+                450-800-1570
               </a>
             </div>
           </motion.div>
@@ -895,10 +895,10 @@ export default function EpoxyGaragePage({ params }: { params: { locale: string }
           <p className="text-white/25 text-xs text-center">
             © 2025 Garage Express · Rive-Sud, Montréal, Laval
           </p>
-          <a href="tel:5148248618" onClick={trackCall}
+          <a href="tel:4508001570" onClick={trackCall}
             className="text-white/40 hover:text-white text-sm transition-colors flex items-center gap-1.5">
             <Phone weight="duotone" size={14} color="#DC2626" />
-            514-824-8618
+            450-800-1570
           </a>
         </div>
       </footer>
@@ -921,7 +921,7 @@ export default function EpoxyGaragePage({ params }: { params: { locale: string }
 
       {/* ─────────── Sticky mobile bottom bar ─────────── */}
       <div className="sm:hidden fixed bottom-0 inset-x-0 z-50 bg-dark/97 backdrop-blur-md border-t border-white/12 px-4 py-3 flex gap-3 safe-area-inset-bottom">
-        <a href="tel:5148248618" onClick={trackCall}
+        <a href="tel:4508001570" onClick={trackCall}
           className="flex-1 flex items-center justify-center gap-2 bg-white/20 border border-white/40 text-white font-bold py-3.5 rounded-xl text-sm transition-all active:bg-white/30">
           {c.stickyCall}
         </a>

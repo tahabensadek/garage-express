@@ -15,7 +15,7 @@ const Footer = dynamic(() => import('@/components/Footer'))
 const copy = {
   fr: {
     /* Header */
-    ctaPhone: '514-824-8618',
+    ctaPhone: '450-800-1570',
     ctaPrimary: 'Obtenir ma soumission gratuite',
 
     /* Hero */
@@ -163,7 +163,7 @@ const copy = {
     ],
   },
   en: {
-    ctaPhone: '514-824-8618',
+    ctaPhone: '450-800-1570',
     ctaPrimary: 'Get my free quote',
     badge: 'Polyaspartic technology — What you need to know',
     heroTitle: 'Not epoxy.',
@@ -293,7 +293,7 @@ export default function PolyaspartiquePage({ params }: { params: { locale: strin
             <a href="#soumission" className="hidden sm:flex items-center gap-2 bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold px-4 py-2 rounded-xl text-sm transition-all">
               {c.ctaPrimary}
             </a>
-            <a href="tel:5148248618" onClick={trackCall} className="flex items-center gap-2 bg-primary hover:bg-red-700 text-white font-bold px-5 py-2.5 rounded-xl text-sm transition-all">
+            <a href="tel:4508001570" onClick={trackCall} className="flex items-center gap-2 bg-primary hover:bg-red-700 text-white font-bold px-5 py-2.5 rounded-xl text-sm transition-all">
               <Phone weight="duotone" size={16} />
               {c.ctaPhone}
             </a>
@@ -337,7 +337,7 @@ export default function PolyaspartiquePage({ params }: { params: { locale: strin
               <a href="#soumission" className="bg-primary hover:bg-red-700 text-white font-black px-7 py-4 rounded-xl text-sm transition-all shadow-2xl shadow-primary/40">
                 {c.ctaPrimary}
               </a>
-              <a href="tel:5148248618" onClick={trackCall} className="bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold px-7 py-4 rounded-xl text-sm transition-all inline-flex items-center gap-2">
+              <a href="tel:4508001570" onClick={trackCall} className="bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold px-7 py-4 rounded-xl text-sm transition-all inline-flex items-center gap-2">
                 <Phone weight="duotone" size={16} color="#DC2626" />
                 {c.ctaPhone}
               </a>
@@ -646,7 +646,7 @@ export default function PolyaspartiquePage({ params }: { params: { locale: strin
 
       {/* Sticky mobile CTA */}
       <div className="sm:hidden fixed bottom-0 inset-x-0 z-50 bg-dark/97 backdrop-blur-md border-t border-white/12 px-4 py-3 flex gap-3">
-        <a href="tel:5148248618" onClick={trackCall}
+        <a href="tel:4508001570" onClick={trackCall}
           className="flex-1 flex items-center justify-center gap-2 bg-white/10 border border-white/20 text-white font-bold py-3 rounded-xl text-sm">
           <Phone weight="duotone" size={16} color="#DC2626" />
           {locale === 'fr' ? 'Appeler' : 'Call'}

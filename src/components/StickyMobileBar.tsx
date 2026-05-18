@@ -20,7 +20,7 @@ export default function StickyMobileBar() {
   return (
     <div className="sm:hidden fixed bottom-0 inset-x-0 z-50 bg-dark/97 backdrop-blur-md border-t border-white/12 px-4 py-3 flex gap-3">
       <a
-        href="tel:5148248618"
+        href="tel:4508001570"
         onClick={trackCall}
         className="flex-1 flex items-center justify-center gap-2 bg-white/20 border border-white/40 text-white font-bold py-3.5 rounded-xl text-sm transition-all active:bg-white/30"
       >

@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from 'react'
 import { motion, useScroll, useTransform, useSpring, useMotionValue, useAnimationFrame, AnimatePresence } from 'framer-motion'
 
 /* ─── helpers ───────────────────────────────────────────────── */
-const PHONE = '+15148248618'
+const PHONE = '+14508001570'
 const RED = '#DC2626'
 
 const FLAKES = [
@@ -497,7 +497,7 @@ function ConceptMagnetic() {
       </p>
       <div className="flex gap-4 flex-wrap">
         <MagneticButton>Obtenir mon estimé</MagneticButton>
-        <MagneticButton>514-824-8618</MagneticButton>
+        <MagneticButton>450-800-1570</MagneticButton>
       </div>
     </div>
   )

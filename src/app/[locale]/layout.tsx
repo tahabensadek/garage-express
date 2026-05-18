@@ -52,7 +52,7 @@ function buildSchemas(locale: string) {
     '@type': ['LocalBusiness', 'HomeAndConstructionBusiness'],
     name: 'Garage Express',
     url: SITE_URL,
-    telephone: '+15148248618',
+    telephone: '+14508001570',
     email: 'info@garageexpress.ca',
     description: isFr
       ? "Spécialiste en revêtement polyaspartique de plancher de garage. Installation professionnelle en 1 jour. Service Montréal, Rive-Sud & Laval."

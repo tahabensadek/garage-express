@@ -11,7 +11,7 @@ const copy = {
     clientCity: (city: string) => `📍 Ville : ${city}`,
     clientGarage: (size: string) => `🏠 Garage : ${size}`,
     clientWaiting: `En attendant notre appel, vous pouvez nous rejoindre directement :`,
-    clientCta: `📞 514-824-8618`,
+    clientCta: `📞 450-800-1570`,
     clientSms: (firstName: string) => `Bonjour ${firstName} ! Votre projet de plancher de garage est entre bonnes mains 💪 On vous appelle très bientôt pour confirmer les détails. — L'équipe Garage Express`,
   },
   en: {
@@ -22,7 +22,7 @@ const copy = {
     clientCity: (city: string) => `📍 City: ${city}`,
     clientGarage: (size: string) => `🏠 Garage: ${size}`,
     clientWaiting: `While you wait for our call, you can reach us directly:`,
-    clientCta: `📞 514-824-8618`,
+    clientCta: `📞 450-800-1570`,
     clientSms: (firstName: string) => `Hi ${firstName}! Your garage floor project is in good hands 💪 We'll call you very soon to confirm the details. — The Garage Express Team`,
   },
 }
@@ -174,7 +174,7 @@ export async function POST(req: Request) {
             </div>
             <p style="color: #444; line-height: 1.6;">${t.clientWaiting}</p>
             <div style="text-align: center; margin-top: 24px;">
-              <a href="tel:5148248618" style="background: #DC2626; color: white; padding: 14px 32px; border-radius: 8px; text-decoration: none; font-weight: bold; font-size: 16px;">${t.clientCta}</a>
+              <a href="tel:4508001570" style="background: #DC2626; color: white; padding: 14px 32px; border-radius: 8px; text-decoration: none; font-weight: bold; font-size: 16px;">${t.clientCta}</a>
             </div>
             <p style="color: #999; font-size: 12px; margin-top: 32px; text-align: center;">Garage Express — Montréal, Rive-Sud & Laval</p>
           </div>

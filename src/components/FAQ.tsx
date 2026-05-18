@@ -53,7 +53,7 @@ export default function FAQ() {
 
         <div className="reveal mt-10 text-center bg-dark border border-white/8 rounded-2xl p-7">
           <p className="text-white/75 mb-4 font-medium">{get('faq.callQuestion')}</p>
-          <a href="tel:5148248618"
+          <a href="tel:4508001570"
             onClick={() => (window as any).gtag?.('event', 'conversion', { send_to: 'AW-17940446235/AoXGCLDrhI0cEJv41epC', value: 1.0, currency: 'CAD' })}
             className="inline-flex items-center gap-2 bg-primary hover:bg-red-700 text-white font-bold px-7 py-3.5 rounded-xl transition-all shadow-lg shadow-primary/25">
             {get('faq.callCta')}
