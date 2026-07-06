@@ -14,12 +14,12 @@ export default function SocialProofBar() {
   return (
     <section className="bg-dark-800 border-y border-white/5 py-0">
       <div className="max-w-7xl mx-auto px-4">
-        <div className="grid grid-cols-2 lg:grid-cols-4 divide-x divide-white/5">
+        <div className="grid grid-cols-2 lg:grid-cols-4 divide-x divide-white/[0.06]">
           {stats.map((s, i) => (
-            <div key={i} className="px-6 py-6 text-center">
-              <div className="font-display text-4xl font-black text-primary leading-none mb-1">{s.value}</div>
+            <div key={i} className="px-6 py-7 text-center">
+              <div className="font-display text-4xl font-black tracking-tight text-primary leading-none mb-1.5">{s.value}</div>
               <div className="text-white font-semibold text-sm mb-0.5">{s.label}</div>
-              <div className="text-white/60 text-xs font-medium">{s.sub}</div>
+              <div className="text-white/50 text-xs font-medium">{s.sub}</div>
             </div>
           ))}
         </div>

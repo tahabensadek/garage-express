@@ -72,7 +72,6 @@ export default function Gallery() {
 
   return (
     <section className="py-24 bg-dark relative overflow-hidden">
-      <div className="absolute inset-0 noise pointer-events-none" />
       <div className="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-white/10 to-transparent" />
 
       <div className="relative z-10 max-w-7xl mx-auto px-4">
@@ -83,10 +82,10 @@ export default function Gallery() {
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
-          <span className="inline-block text-primary text-xs font-bold tracking-widest uppercase border border-primary/30 bg-primary/10 px-4 py-2 rounded-full mb-5">
+          <span className="eyebrow eyebrow-center mb-5">
             {fr ? 'Nos réalisations' : 'Our work'}
           </span>
-          <h2 className="font-display text-5xl sm:text-6xl font-black text-white uppercase leading-tight mb-4">
+          <h2 className="section-title text-white mb-4">
             {fr ? 'Résultats' : 'Results'}
             <span className="block text-gradient">{fr ? 'réels.' : 'that speak.'}</span>
           </h2>
@@ -116,10 +115,7 @@ export default function Gallery() {
           transition={{ duration: 0.5, delay: 0.4 }}
           viewport={{ once: true }}
         >
-          <a
-            href="#soumission"
-            className="inline-flex items-center gap-2 bg-primary hover:bg-red-700 text-white font-bold px-8 py-4 rounded-xl transition-all text-sm uppercase tracking-wide"
-          >
+          <a href="#soumission" className="btn-primary px-8 py-4 text-sm uppercase tracking-wide">
             {fr ? 'Obtenir mon estimé gratuit' : 'Get my free estimate'}
           </a>
         </motion.div>

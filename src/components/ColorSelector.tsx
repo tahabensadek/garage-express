@@ -167,7 +167,7 @@ function ColorModal({ file, onClose, fr }: { file: string, onClose: () => void, 
           <a
             href="#soumission"
             onClick={onClose}
-            className="block w-full bg-primary hover:bg-red-700 text-white font-bold py-3.5 rounded-xl transition-colors text-sm uppercase tracking-wide"
+            className="btn-primary w-full py-3.5 text-sm uppercase tracking-wide"
           >
             {fr ? `Je veux ${label}` : `I want ${label}`}
           </a>
@@ -186,10 +186,10 @@ export default function ColorSelector() {
     <>
       <section id="couleurs" className="py-24 bg-dark overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 mb-16 text-center">
-          <span className="inline-block text-primary text-sm font-bold tracking-widest uppercase mb-4">
+          <span className="eyebrow eyebrow-center mb-5">
             {fr ? '137 nuances disponibles' : '137 shades available'}
           </span>
-          <h2 className="font-display text-5xl sm:text-6xl font-black text-white uppercase leading-tight mb-4">
+          <h2 className="section-title text-white mb-4">
             {fr ? 'Votre garage,' : 'Your garage,'}
             <span className="block text-gradient">{fr ? 'votre signature.' : 'your signature.'}</span>
           </h2>
@@ -202,7 +202,7 @@ export default function ColorSelector() {
             href="https://rlaiiydrgywcdrah.public.blob.vercel-storage.com/guide-couleurs.pdf"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 bg-white/8 hover:bg-white/15 border border-white/15 text-white/70 hover:text-white text-sm font-semibold px-5 py-2.5 rounded-xl transition-all"
+            className="btn-ghost px-5 py-2.5 text-sm font-semibold text-white/70 hover:text-white"
           >
             <DownloadSimple weight="duotone" size={16} />
             {fr ? 'Télécharger le catalogue complet (PDF)' : 'Download full catalog (PDF)'}
@@ -227,10 +227,7 @@ export default function ColorSelector() {
               ? "Vous hésitez ? On vous conseille lors de l'estimé gratuit."
               : "Can't decide? We'll guide you during your free estimate."}
           </p>
-          <a
-            href="#soumission"
-            className="inline-flex items-center gap-2 bg-primary hover:bg-red-700 text-white font-bold px-8 py-4 rounded-xl transition-all text-sm uppercase tracking-wide"
-          >
+          <a href="#soumission" className="btn-primary px-8 py-4 text-sm uppercase tracking-wide">
             {fr ? 'Obtenir mon estimé gratuit' : 'Get my free estimate'}
           </a>
         </div>

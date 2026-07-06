@@ -26,14 +26,12 @@ export default function Process() {
     <section className="py-24 bg-gray-50">
       <div className="max-w-7xl mx-auto px-4">
         <div className="text-center mb-16 reveal">
-          <div className="inline-block bg-primary/8 border border-primary/15 text-primary font-semibold text-sm uppercase tracking-widest px-4 py-2 rounded-full mb-5">
-            {get('process.badge')}
-          </div>
-          <h2 className="font-display text-5xl sm:text-6xl font-black text-dark uppercase leading-tight mb-4">
+          <span className="eyebrow eyebrow-center mb-5">{get('process.badge')}</span>
+          <h2 className="section-title text-dark mb-4">
             {get('process.title')}
             <span className="block text-gradient">{get('process.titleHighlight')}</span>
           </h2>
-          <p className="text-gray-600 text-lg max-w-2xl mx-auto">
+          <p className="text-zinc-600 text-lg max-w-2xl mx-auto">
             {get('process.subtitle')}
           </p>
         </div>
@@ -57,11 +55,11 @@ export default function Process() {
                 </div>
 
                 {/* Content */}
-                <div className="flex-1 bg-white rounded-2xl p-6 border border-gray-200 shadow-sm mb-2">
-                  <h3 className="font-display text-xl font-black text-dark uppercase mb-2">{step.title}</h3>
-                  <p className="text-gray-700 text-sm leading-relaxed mb-3">{step.desc}</p>
-                  <div className="bg-primary/8 border-l-4 border-primary text-primary text-xs font-medium px-4 py-2.5 rounded-r-lg leading-relaxed">
-                    💡 {step.detail}
+                <div className="flex-1 card-light p-6 mb-2">
+                  <h3 className="font-display text-xl font-black text-dark uppercase tracking-tight mb-2">{step.title}</h3>
+                  <p className="text-zinc-600 text-sm leading-relaxed mb-3">{step.desc}</p>
+                  <div className="bg-red-50/70 border-l-2 border-primary text-primary/90 text-xs font-medium px-4 py-2.5 rounded-r-lg leading-relaxed">
+                    {step.detail}
                   </div>
                 </div>
               </div>
@@ -70,7 +68,7 @@ export default function Process() {
 
           {/* End badge */}
           <div className="reveal mt-8 text-center bg-dark text-white rounded-2xl p-6 max-w-2xl mx-auto">
-            <div className="font-display text-3xl font-black uppercase mb-2">
+            <div className="font-display text-3xl font-black uppercase tracking-tight mb-2">
               {get('process.endBadge')}
             </div>
             <div className="text-white/75 text-sm">

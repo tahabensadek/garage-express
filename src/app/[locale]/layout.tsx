@@ -3,7 +3,7 @@ import '../globals.css'
 import { GoogleAnalytics } from '@next/third-parties/google'
 import Script from 'next/script'
 import LenisProvider from '@/components/LenisProvider'
-import MagneticCursor from '@/components/MagneticCursor'
+import { fontClasses } from '../fonts'
 
 const SITE_URL = 'https://garagexpress.ca'
 
@@ -185,7 +185,7 @@ export default function RootLayout({
   const schemas = buildSchemas(locale)
 
   return (
-    <html lang={locale}>
+    <html lang={locale} className={fontClasses}>
       <head>
         <link rel="icon" href="/favicon/favicon.ico" sizes="any" />
         <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png" />
@@ -200,7 +200,6 @@ export default function RootLayout({
       <body>
         {children}
         <LenisProvider />
-        <MagneticCursor />
       </body>
       <GoogleAnalytics gaId="G-RF7B3D0RPS" />
       <Script async src="https://www.googletagmanager.com/gtag/js?id=AW-17940446235" strategy="afterInteractive" />

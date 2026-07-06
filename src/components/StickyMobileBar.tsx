@@ -1,9 +1,10 @@
 'use client'
+import { Phone } from '@phosphor-icons/react'
 import { useTranslations } from '@/hooks/useTranslations'
 
 const copy = {
-  fr: { call: '📞 Appeler', cta: 'Soumission gratuite →' },
-  en: { call: '📞 Call', cta: 'Free quote →' },
+  fr: { call: 'Appeler', cta: 'Soumission gratuite →' },
+  en: { call: 'Call', cta: 'Free quote →' },
 }
 
 export default function StickyMobileBar() {
@@ -18,17 +19,18 @@ export default function StickyMobileBar() {
     })
 
   return (
-    <div className="sm:hidden fixed bottom-0 inset-x-0 z-50 bg-dark/97 backdrop-blur-md border-t border-white/12 px-4 py-3 flex gap-3">
+    <div className="sm:hidden fixed bottom-0 inset-x-0 z-50 bg-dark/95 backdrop-blur-md border-t border-white/10 px-4 py-3 flex gap-3">
       <a
         href="tel:4508001570"
         onClick={trackCall}
-        className="flex-1 flex items-center justify-center gap-2 bg-white/20 border border-white/40 text-white font-bold py-3.5 rounded-xl text-sm transition-all active:bg-white/30"
+        className="flex-1 flex items-center justify-center gap-2 bg-white/10 border border-white/25 text-white font-bold py-3.5 rounded-full text-sm transition-all active:bg-white/20"
       >
+        <Phone weight="fill" size={16} color="#DC2626" />
         {c.call}
       </a>
       <a
         href="#soumission"
-        className="flex items-center justify-center gap-2 bg-primary text-white font-black py-3.5 rounded-xl text-sm transition-all active:bg-red-700 shadow-lg shadow-primary/30"
+        className="flex items-center justify-center gap-2 bg-primary text-white font-black py-3.5 rounded-full text-sm transition-all active:bg-primary-dark shadow-lg shadow-primary/30"
         style={{ flex: 2 }}
       >
         {c.cta}

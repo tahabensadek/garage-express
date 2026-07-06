@@ -28,7 +28,7 @@ function Counter({ target, suffix, decimal }: { target: number; suffix: string; 
   }, [target, decimal])
 
   return (
-    <div ref={ref} className="font-display text-6xl sm:text-7xl font-black text-white tabular-nums leading-none">
+    <div ref={ref} className="font-display text-5xl sm:text-6xl font-black tracking-tight text-white tabular-nums leading-none">
       {val}{suffix}
     </div>
   )
@@ -47,8 +47,7 @@ export default function Stats() {
 
   return (
     <section className="relative py-20 bg-dark overflow-hidden">
-      <div className="absolute -top-40 -left-40 w-[28rem] h-[28rem] bg-primary/10 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute -bottom-40 -right-40 w-96 h-96 bg-primary/8 rounded-full blur-3xl pointer-events-none" />
+      <div className="glow-red absolute -top-32 inset-x-0 h-64 pointer-events-none" />
       <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/10 to-transparent" />
       <div className="absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-white/10 to-transparent" />
 
@@ -57,7 +56,7 @@ export default function Stats() {
           {stats.map((s, i) => (
             <motion.div
               key={i}
-              className="flex flex-col items-center text-center py-8 px-6 border-r border-white/8 last:border-0"
+              className="flex flex-col items-center text-center py-8 px-6 border-r border-white/[0.08] last:border-0"
               initial={{ opacity: 0, y: 24 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: i * 0.1 }}

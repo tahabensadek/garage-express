@@ -28,14 +28,12 @@ export default function About() {
       <div className="max-w-7xl mx-auto px-4">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           <div className="reveal">
-            <div className="inline-block bg-primary/8 border border-primary/15 text-primary font-semibold text-sm uppercase tracking-widest px-4 py-2 rounded-full mb-6">
-              {get('about.badge')}
-            </div>
-            <h2 className="font-display text-5xl sm:text-6xl font-black text-dark uppercase leading-tight mb-6">
+            <span className="eyebrow mb-6">{get('about.badge')}</span>
+            <h2 className="section-title text-dark mb-6">
               {get('about.title')}
               <span className="block text-gradient">{get('about.titleHighlight')}</span>
             </h2>
-            <div className="space-y-5 text-gray-600 leading-relaxed">
+            <div className="space-y-5 text-zinc-600 leading-relaxed">
               <p className="text-lg">
                 {get('about.p1Pre')} <strong className="text-dark">{get('about.p1Bold')}</strong>
               </p>

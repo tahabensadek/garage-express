@@ -23,10 +23,8 @@ export default function ReturnToService() {
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
-          <div className="inline-block bg-dark/5 border border-dark/10 text-dark/60 font-semibold text-sm uppercase tracking-widest px-4 py-2 rounded-full mb-5">
-            {get('returnToService.badge')}
-          </div>
-          <h2 className="font-display text-4xl sm:text-5xl font-black text-dark uppercase leading-tight">
+          <span className="eyebrow eyebrow-center mb-5">{get('returnToService.badge')}</span>
+          <h2 className="font-display font-black uppercase tracking-tight leading-[0.95] text-4xl sm:text-5xl text-dark">
             {get('returnToService.title')}
             <span className="block text-gradient">{get('returnToService.titleHighlight')}</span>
           </h2>
@@ -72,8 +70,7 @@ export default function ReturnToService() {
         >
           <p className="text-white/70 text-sm text-center sm:text-left"
             dangerouslySetInnerHTML={{ __html: get('returnToService.vsNote') }} />
-          <a href="#soumission"
-            className="flex-shrink-0 bg-primary hover:bg-red-700 text-white font-black px-6 py-3 rounded-xl text-sm transition-all whitespace-nowrap">
+          <a href="#soumission" className="btn-primary flex-shrink-0 px-6 py-3 text-sm">
             {get('returnToService.cta')}
           </a>
         </motion.div>

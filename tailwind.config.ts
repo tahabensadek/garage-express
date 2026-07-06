@@ -5,16 +5,16 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        primary: { DEFAULT: '#DC2626', dark: '#991B1B', light: '#EF4444' },
-        dark: { DEFAULT: '#0C0C0C', 800: '#161616', 700: '#1F1F1F', 600: '#2A2A2A' },
+        primary: { DEFAULT: '#DC2626', dark: '#B91C1C', light: '#EF4444' },
+        dark: { DEFAULT: '#0B0B0D', 800: '#131316', 700: '#1C1C21', 600: '#27272E' },
+        accent: { DEFAULT: '#F59E0B' },
       },
       fontFamily: {
-        display: ['"Barlow Condensed"', 'sans-serif'],
-        body: ['Barlow', 'sans-serif'],
+        display: ['var(--font-display)', 'Archivo', 'system-ui', 'sans-serif'],
+        body: ['var(--font-body)', 'Inter', 'system-ui', 'sans-serif'],
       },
       animation: {
         'fade-up': 'fadeUp 0.6s ease forwards',
-        'shimmer': 'shimmer 2.5s ease-in-out infinite',
       },
       keyframes: {
         fadeUp: {

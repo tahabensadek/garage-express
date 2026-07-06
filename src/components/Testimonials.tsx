@@ -100,14 +100,14 @@ export default function Testimonials() {
       <div className="max-w-7xl mx-auto px-4">
         <div className="text-center mb-14 reveal">
           <div className="inline-flex items-center gap-2 mb-4">
-            {[...Array(5)].map((_, i) => <Star key={i} weight="fill" size={20} color="#DC2626" />)}
+            {[...Array(5)].map((_, i) => <Star key={i} weight="fill" size={20} color="#F59E0B" />)}
             <span className="font-bold text-dark ml-1">{get('testimonials.rating')}</span>
           </div>
-          <h2 className="font-display text-5xl sm:text-6xl font-black text-dark uppercase leading-tight mb-4">
+          <h2 className="section-title text-dark mb-4">
             {get('testimonials.title')}
             <span className="block text-gradient">{get('testimonials.titleHighlight')}</span>
           </h2>
-          <p className="text-gray-500 text-lg max-w-xl mx-auto">
+          <p className="text-zinc-500 text-lg max-w-xl mx-auto">
             {get('testimonials.subtitle')}
           </p>
         </div>
@@ -122,9 +122,9 @@ export default function Testimonials() {
           >
             <Quotes weight="duotone" size={64} color="rgba(220,38,38,0.15)" className="absolute top-6 right-8" />
             <div className="flex gap-1 mb-3">
-              {[...Array(5)].map((_, i) => <Star key={i} weight="fill" size={20} color="#DC2626" />)}
+              {[...Array(5)].map((_, i) => <Star key={i} weight="fill" size={20} color="#F59E0B" />)}
             </div>
-            <h3 className="font-display text-2xl font-black uppercase text-white mb-4">{featured.title}</h3>
+            <h3 className="font-display text-2xl font-black uppercase tracking-tight text-white mb-4">{featured.title}</h3>
             <p className="text-white/60 leading-relaxed mb-6">{featured.text}</p>
             <div className="flex items-center justify-between border-t border-white/10 pt-5">
               <div>
@@ -149,10 +149,10 @@ export default function Testimonials() {
               href={GOOGLE_MAPS_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className={`reveal reveal-delay-${i + 1} block bg-gray-50 border border-gray-100 rounded-2xl p-6 card-lift hover:border-primary/30 hover:shadow-lg hover:shadow-primary/5 transition-all group`}
+              className={`reveal reveal-delay-${i + 1} block card-light card-lift p-6 hover:border-primary/30 transition-all group`}
             >
               <div className="flex gap-1 mb-3">
-                {[...Array(5)].map((_, j) => <Star key={j} weight="fill" size={16} color="#DC2626" />)}
+                {[...Array(5)].map((_, j) => <Star key={j} weight="fill" size={16} color="#F59E0B" />)}
               </div>
               <h4 className="font-bold text-dark mb-2 text-sm leading-snug">{r.title}</h4>
               <p className="text-gray-500 text-sm leading-relaxed mb-5">{r.text}</p>
@@ -181,7 +181,7 @@ export default function Testimonials() {
             className="inline-flex items-center gap-3 bg-gray-50 border border-gray-200 hover:border-primary/30 rounded-full px-6 py-3 transition-all group"
           >
             <div className="flex gap-1">
-              {[...Array(5)].map((_, i) => <Star key={i} weight="fill" size={16} color="#facc15" />)}
+              {[...Array(5)].map((_, i) => <Star key={i} weight="fill" size={16} color="#F59E0B" />)}
             </div>
             <span className="font-bold text-dark">5.0 Google</span>
             <span className="text-gray-400 text-xs group-hover:text-primary transition-colors">

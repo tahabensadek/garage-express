@@ -50,8 +50,7 @@ export default function Navbar() {
             {get('nav.phone')}
           </a>
           
-          <a href="#soumission"
-            className="relative overflow-hidden bg-primary hover:bg-primary-dark text-white font-bold px-5 py-2.5 rounded-lg text-sm transition-all duration-200 btn-shimmer">
+          <a href="#soumission" className="btn-primary px-5 py-2.5 text-sm">
             {get('nav.cta')}
           </a>
         </div>

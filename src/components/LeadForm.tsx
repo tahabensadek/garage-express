@@ -350,7 +350,7 @@ export default function LeadForm() {
         <div className="w-20 h-20 bg-primary/20 rounded-full flex items-center justify-center mx-auto mb-6">
           <CheckCircle weight="duotone" size={40} color="#DC2626" />
         </div>
-        <h2 className="font-display text-5xl font-black text-white uppercase mb-4">{get('leadForm.confirmationTitle')}</h2>
+        <h2 className="font-display text-5xl font-black text-white uppercase tracking-tight mb-4">{get('leadForm.confirmationTitle')}</h2>
         <p 
           className="text-white/80 text-lg mb-8"
           dangerouslySetInnerHTML={{ 
@@ -401,15 +401,13 @@ export default function LeadForm() {
   )
 
   return (
-    <section id="soumission" className="py-24 bg-dark noise relative">
+    <section id="soumission" className="py-24 bg-dark relative">
       <div className="relative z-10 max-w-7xl mx-auto px-4">
         <div className="grid lg:grid-cols-2 gap-14 items-start">
-          
+
           <div className="reveal">
-            <div className="inline-block bg-primary/15 border border-primary/30 text-primary font-semibold text-sm uppercase tracking-widest px-4 py-2 rounded-full mb-6">
-              {get('leadForm.badge')}
-            </div>
-            <h2 className="font-display text-5xl sm:text-6xl font-black text-white uppercase leading-tight mb-6">
+            <span className="eyebrow mb-6">{get('leadForm.badge')}</span>
+            <h2 className="section-title text-white mb-6">
               {get('leadForm.title')}
               <span className="block text-gradient">{get('leadForm.titleHighlight')}</span>
             </h2>
@@ -501,7 +499,7 @@ export default function LeadForm() {
                       <div className="text-gray-400 text-xs mt-1.5">{get('leadForm.emailHelp')}</div>
                     </div>
                     <button type="button" onClick={() => step1ok && setStep(2)} disabled={!step1ok}
-                      className="w-full py-4 bg-primary hover:bg-primary-dark disabled:opacity-30 disabled:cursor-not-allowed text-white font-bold rounded-xl text-base transition-all flex items-center justify-center gap-2">
+                      className="btn-primary w-full py-4 text-base disabled:opacity-30 disabled:cursor-not-allowed disabled:shadow-none disabled:translate-y-0">
                       {get('leadForm.continue')} <ArrowRight weight="bold" size={20} />
                     </button>
                     
@@ -614,7 +612,7 @@ export default function LeadForm() {
 
                     <div className="flex gap-3 pt-2">
                       <button type="button" onClick={() => setStep(1)}
-                        className="px-6 py-4 bg-gray-100 hover:bg-gray-200 text-dark font-bold rounded-xl transition-all text-sm">
+                        className="btn px-6 py-4 bg-zinc-100 hover:bg-zinc-200 text-dark text-sm">
                         {get('leadForm.back')}
                       </button>
                       <button type="button" onClick={() => {
@@ -626,7 +624,7 @@ export default function LeadForm() {
                         }).catch(() => {})
                         setStep(3)
                       }} disabled={!step2ok}
-                        className="flex-1 py-4 bg-primary hover:bg-primary-dark disabled:opacity-30 disabled:cursor-not-allowed text-white font-bold rounded-xl text-base transition-all flex items-center justify-center gap-2">
+                        className="btn-primary flex-1 py-4 text-base disabled:opacity-30 disabled:cursor-not-allowed disabled:shadow-none disabled:translate-y-0">
                         {get('leadForm.continue')} <ArrowRight weight="bold" size={20} />
                       </button>
                     </div>
@@ -755,11 +753,11 @@ export default function LeadForm() {
 
                     <div className="flex gap-3 pt-2">
                       <button type="button" onClick={() => setStep(2)}
-                        className="px-6 py-4 bg-gray-100 hover:bg-gray-200 text-dark font-bold rounded-xl transition-all text-sm">
+                        className="btn px-6 py-4 bg-zinc-100 hover:bg-zinc-200 text-dark text-sm">
                         {get('leadForm.back')}
                       </button>
                       <button type="submit" disabled={!step3ok || loading}
-                        className="flex-1 py-4 bg-primary hover:bg-primary-dark disabled:opacity-40 disabled:cursor-not-allowed text-white font-bold rounded-xl text-base transition-all flex items-center justify-center gap-2 relative overflow-hidden">
+                        className="btn-primary flex-1 py-4 text-base disabled:opacity-40 disabled:cursor-not-allowed disabled:shadow-none disabled:translate-y-0">
                         {loading ? (
                           <span className="flex items-center gap-2">
                             <svg className="animate-spin w-5 h-5" viewBox="0 0 24 24" fill="none">

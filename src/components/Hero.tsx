@@ -120,13 +120,13 @@ export default function Hero() {
           >
             <div className="flex gap-0.5">
               {[...Array(5)].map((_, i) => (
-                <Star key={i} weight="fill" size={16} color="#DC2626" />
+                <Star key={i} weight="fill" size={16} color="#F59E0B" />
               ))}
             </div>
             <span className="text-white/70 text-sm">{get('hero.reviews')}</span>
           </motion.div>
 
-          <h1 className="font-display text-6xl sm:text-7xl lg:text-[6rem] font-black leading-none text-white uppercase tracking-tight mb-4">
+          <h1 className="font-display text-5xl sm:text-6xl lg:text-7xl font-black leading-[0.95] text-white uppercase tracking-tight mb-5">
             <SplitReveal text={get('hero.title')} delay={0.2} />
             <span className="block text-gradient overflow-hidden">
               <motion.span
@@ -174,9 +174,9 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.72 }}
           >
-            <a href="#tarifs" className="bg-white/8 hover:bg-white/15 backdrop-blur border border-white/12 rounded-xl px-5 py-3 transition-all cursor-pointer">
-              <div className="text-white/50 text-xs uppercase tracking-widest mb-1">{get('hero.startingFrom')}</div>
-              <div className="font-display text-3xl font-black text-white">2 749<span className="text-lg text-white/70">,99$</span></div>
+            <a href="#tarifs" className="bg-white/5 hover:bg-white/10 backdrop-blur border border-white/15 rounded-2xl px-5 py-3 transition-all cursor-pointer">
+              <div className="text-white/50 text-[11px] font-semibold uppercase tracking-[0.2em] mb-1">{get('hero.startingFrom')}</div>
+              <div className="font-display text-3xl font-black tracking-tight text-white">2 749<span className="text-lg text-white/70">,99$</span></div>
             </a>
             <div className="flex items-center">
               <span className="text-white/40 text-xs leading-tight">
@@ -192,7 +192,7 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.8 }}
           >
             {heroSent ? (
-              <div className="inline-flex items-center gap-3 bg-green-500/15 border border-green-500/30 text-green-400 font-bold px-6 py-4 rounded-xl text-base mb-4">
+              <div className="inline-flex items-center gap-3 bg-green-500/15 border border-green-500/30 text-green-400 font-bold px-6 py-4 rounded-full text-base mb-4">
                 {hc.success}
               </div>
             ) : (
@@ -203,12 +203,12 @@ export default function Hero() {
                   placeholder={hc.phonePlaceholder}
                   value={heroPhone}
                   onChange={e => setHeroPhone(e.target.value)}
-                  className="flex-1 bg-white/10 border border-white/20 text-white placeholder-white/40 rounded-xl px-4 py-3.5 text-sm focus:outline-none focus:border-white/40 focus:bg-white/15 transition-all backdrop-blur-sm"
+                  className="flex-1 bg-white/10 border border-white/20 text-white placeholder-white/40 rounded-full px-5 py-3.5 text-sm focus:outline-none focus:border-white/40 focus:bg-white/15 transition-all backdrop-blur-sm"
                 />
                 <button
                   type="submit"
                   disabled={heroLoading}
-                  className="relative overflow-hidden bg-primary hover:bg-red-700 disabled:opacity-70 text-white font-black px-6 py-3.5 rounded-xl text-sm transition-all shadow-2xl shadow-primary/30 btn-shimmer whitespace-nowrap"
+                  className="btn-primary px-7 py-3.5 text-sm disabled:opacity-70"
                 >
                   {heroLoading ? '...' : hc.submitCta}
                 </button>
@@ -216,7 +216,7 @@ export default function Hero() {
             )}
             <a href={`tel:${get('nav.phone').replace(/-/g, '')}`}
               onClick={() => (window as any).gtag?.('event', 'conversion', { send_to: 'AW-17940446235/AoXGCLDrhI0cEJv41epC', value: 1.0, currency: 'CAD' })}
-              className="group bg-white/8 hover:bg-white/15 border border-white/20 text-white font-semibold px-8 py-4 rounded-xl text-base transition-all duration-200 inline-flex items-center justify-center gap-2 backdrop-blur-sm">
+              className="btn-ghost px-8 py-4 text-base font-semibold">
               <Phone weight="duotone" size={20} color="#DC2626" />
               {get('hero.ctaPhone')}
             </a>

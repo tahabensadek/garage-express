@@ -61,11 +61,10 @@ function TiltCard({ children, highlight, delay }: { children: React.ReactNode; h
         className={`relative rounded-2xl p-7 border overflow-hidden cursor-default h-full ${
           highlight
             ? 'bg-primary/10 border-primary/30 ring-1 ring-primary/20'
-            : 'bg-white/4 border-white/8'
+            : 'bg-white/[0.04] border-white/10'
         }`}
-        style={{ willChange: 'transform', '--shine-delay': `${delay}s` } as React.CSSProperties}
+        style={{ willChange: 'transform' }}
       >
-        <span className="shine-sweep" />
         {children}
       </div>
     </motion.div>
@@ -85,10 +84,8 @@ export default function Benefits() {
   ]
 
   return (
-    <section className="py-24 bg-dark noise relative overflow-hidden">
-      {/* CSS-only ambient orbs — no JS */}
-      <div className="orb-1 absolute -top-32 -right-32 w-[30rem] h-[30rem] rounded-full bg-primary/8 blur-3xl pointer-events-none" />
-      <div className="orb-2 absolute -bottom-32 -left-32 w-96 h-96 rounded-full bg-primary/6 blur-3xl pointer-events-none" />
+    <section className="py-24 bg-dark relative overflow-hidden">
+      <div className="absolute -top-32 -right-32 w-[30rem] h-[30rem] rounded-full bg-primary/[0.07] blur-3xl pointer-events-none" />
 
       <div className="relative z-10 max-w-7xl mx-auto px-4">
         <motion.div
@@ -98,14 +95,12 @@ export default function Benefits() {
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
-          <div className="inline-block bg-primary/15 border border-primary/30 text-primary font-semibold text-sm uppercase tracking-widest px-4 py-2 rounded-full mb-5">
-            {get('benefits.badge')}
-          </div>
-          <h2 className="font-display text-5xl sm:text-6xl font-black text-white uppercase leading-tight mb-4">
+          <span className="eyebrow eyebrow-center mb-5">{get('benefits.badge')}</span>
+          <h2 className="section-title text-white mb-4">
             {get('benefits.title')}
             <span className="block text-gradient">{get('benefits.titleHighlight')}</span>
           </h2>
-          <p className="text-white/70 text-lg max-w-2xl mx-auto">
+          <p className="text-white/60 text-lg max-w-2xl mx-auto">
             {get('benefits.subtitle')}
           </p>
         </motion.div>
@@ -113,25 +108,25 @@ export default function Benefits() {
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
           {benefits.map((b, i) => (
             <TiltCard key={i} highlight={b.highlight} delay={i * 0.08}>
-              <div className={`w-12 h-12 rounded-xl flex items-center justify-center mb-5 ${
-                b.highlight ? 'bg-primary' : 'bg-white/8'
+              <div className={`w-12 h-12 rounded-2xl flex items-center justify-center mb-5 ${
+                b.highlight ? 'bg-primary' : 'bg-white/[0.07] border border-white/10'
               }`}>
                 <b.icon weight="duotone" size={24} color={b.highlight ? '#ffffff' : '#DC2626'} />
               </div>
-              <h3 className="font-display text-xl font-bold text-white uppercase leading-tight mb-3">{b.title}</h3>
-              <p className="text-white/75 text-sm leading-relaxed">{b.desc}</p>
+              <h3 className="font-display text-xl font-bold text-white uppercase tracking-tight leading-tight mb-3">{b.title}</h3>
+              <p className="text-white/60 text-sm leading-relaxed">{b.desc}</p>
             </TiltCard>
           ))}
         </div>
 
         <motion.div
-          className="mt-14 bg-white/4 border border-white/8 rounded-3xl p-8"
+          className="mt-14 bg-white/[0.04] border border-white/10 rounded-3xl p-8"
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
           viewport={{ once: true }}
         >
-          <h3 className="font-display text-3xl font-black text-white uppercase text-center mb-8">
+          <h3 className="font-display text-3xl font-black text-white uppercase tracking-tight text-center mb-8">
             {get('benefits.comparisonTitle')}
           </h3>
           <div className="overflow-x-auto">

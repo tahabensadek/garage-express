@@ -13,7 +13,7 @@ export default function SystemLayers() {
   const { get, locale } = useTranslations()
 
   return (
-    <section className="py-24 bg-dark noise relative overflow-hidden">
+    <section className="py-24 bg-dark relative overflow-hidden">
       <div className="absolute -top-40 right-0 w-[28rem] h-[28rem] rounded-full bg-primary/6 blur-3xl pointer-events-none" />
 
       <div className="relative z-10 max-w-6xl mx-auto px-4">
@@ -24,14 +24,12 @@ export default function SystemLayers() {
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
-          <div className="inline-block bg-primary/15 border border-primary/30 text-primary font-semibold text-sm uppercase tracking-widest px-4 py-2 rounded-full mb-5">
-            {get('systemLayers.badge')}
-          </div>
-          <h2 className="font-display text-5xl sm:text-6xl font-black text-white uppercase leading-tight mb-4">
+          <span className="eyebrow eyebrow-center mb-5">{get('systemLayers.badge')}</span>
+          <h2 className="section-title text-white mb-4">
             {get('systemLayers.title')}
             <span className="block text-gradient">{get('systemLayers.titleHighlight')}</span>
           </h2>
-          <p className="text-white/65 text-lg max-w-2xl mx-auto">
+          <p className="text-white/60 text-lg max-w-2xl mx-auto">
             {get('systemLayers.subtitle')}
           </p>
         </motion.div>
@@ -141,8 +139,7 @@ export default function SystemLayers() {
               transition={{ duration: 0.5, delay: 0.4 }}
               viewport={{ once: true }}
             >
-              <a href="#tarifs"
-                className="flex items-center justify-center gap-2 w-full bg-primary hover:bg-red-700 text-white font-black px-6 py-4 rounded-xl text-sm transition-all shadow-lg shadow-primary/25">
+              <a href="#tarifs" className="btn-primary w-full px-6 py-4 text-sm">
                 {get('systemLayers.cta')} →
               </a>
               <p className="text-center mt-3">

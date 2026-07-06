@@ -59,27 +59,25 @@ export default function Pricing() {
     <section id="tarifs" className="py-24 bg-white">
       <div className="max-w-7xl mx-auto px-4">
         <div className="text-center mb-14 reveal">
-          <div className="inline-block bg-primary/8 border border-primary/15 text-primary font-semibold text-sm uppercase tracking-widest px-4 py-2 rounded-full mb-5">
-            {get('pricing.badge')}
-          </div>
-          <h2 className="font-display text-5xl sm:text-6xl font-black text-dark uppercase leading-tight mb-4">
+          <span className="eyebrow eyebrow-center mb-5">{get('pricing.badge')}</span>
+          <h2 className="section-title text-dark mb-4">
             {get('pricing.title')}
             <span className="block text-gradient">{get('pricing.titleHighlight')}</span>
           </h2>
-          <p className="text-gray-600 text-lg max-w-2xl mx-auto">
+          <p className="text-zinc-600 text-lg max-w-2xl mx-auto">
             {get('pricing.subtitle')}
           </p>
         </div>
 
         <div className="grid md:grid-cols-3 gap-5 max-w-6xl mx-auto mb-10">
           {plans.map((plan, i) => (
-            <div key={i} className={`reveal reveal-delay-${i + 1} relative rounded-3xl overflow-hidden card-lift ${
+            <div key={i} className={`reveal reveal-delay-${i + 1} relative rounded-3xl overflow-hidden card-lift bg-white ${
               plan.popular
-                ? 'shadow-2xl shadow-primary/20 ring-2 ring-primary'
-                : 'border-2 border-gray-200 shadow-lg'
+                ? 'shadow-2xl shadow-primary/15 ring-2 ring-primary'
+                : 'border border-zinc-200 shadow-sm'
             }`}>
               {plan.badge && (
-                <div className="bg-gradient-to-r from-primary to-red-500 text-white text-center py-3 text-sm font-bold tracking-wide">
+                <div className="bg-primary text-white text-center py-2.5 text-xs font-bold uppercase tracking-[0.2em]">
                   {plan.badge}
                 </div>
               )}
@@ -95,8 +93,8 @@ export default function Pricing() {
                   </div>
 
                   <div className="flex items-baseline gap-1 mt-4">
-                    <span className="font-display text-6xl font-black text-dark leading-none">{plan.price}</span>
-                    <span className="font-display text-3xl font-black text-gray-500">,99$</span>
+                    <span className="font-display text-5xl font-black tracking-tight text-dark leading-none">{plan.price}</span>
+                    <span className="font-display text-2xl font-black text-zinc-400">,99$</span>
                   </div>
                   <div className="mt-2 flex gap-3 flex-wrap">
                     <span className="text-xs text-gray-600 bg-gray-100 border border-gray-200 px-2.5 py-1 rounded-lg font-medium">{get('pricing.fixedPrice')}</span>
@@ -131,11 +129,7 @@ export default function Pricing() {
                 )}
 
                 <a href="#soumission"
-                  className={`relative overflow-hidden w-full py-4 rounded-xl font-bold text-base flex items-center justify-center gap-2 transition-all duration-200 btn-shimmer ${
-                    plan.popular
-                      ? 'bg-primary hover:bg-primary-dark text-white shadow-xl shadow-primary/25'
-                      : 'bg-dark hover:bg-dark-700 text-white shadow-lg'
-                  }`}>
+                  className={`${plan.popular ? 'btn-primary' : 'btn-dark'} w-full py-4 text-base`}>
                   {plan.cta}
                   <ArrowRight weight="bold" size={20} />
                 </a>
@@ -148,7 +142,7 @@ export default function Pricing() {
         <div className="reveal max-w-6xl mx-auto">
           <button
             onClick={() => setAddonsOpen(!addonsOpen)}
-            className="w-full flex items-center justify-between bg-gray-50 hover:bg-gray-100 border-2 border-gray-200 hover:border-primary/30 rounded-2xl p-6 transition-all duration-200 group">
+            className="w-full flex items-center justify-between bg-zinc-50 hover:bg-zinc-100 border border-zinc-200 hover:border-primary/30 rounded-2xl p-6 transition-all duration-200 group">
             <div className="text-left">
               <div className="font-bold text-dark text-lg">{get('pricing.addonsTitle')}</div>
               <div className="text-gray-500 text-sm">{get('pricing.addonsSubtitle')}</div>
@@ -157,7 +151,7 @@ export default function Pricing() {
           </button>
 
           {addonsOpen && (
-            <div className="mt-2 bg-gray-50 border-2 border-gray-200 rounded-2xl p-6 space-y-4">
+            <div className="mt-2 bg-zinc-50 border border-zinc-200 rounded-2xl p-6 space-y-4">
               {addons.map((addon, i) => (
                 <div key={i} className="flex items-start justify-between gap-4 pb-4 border-b border-gray-200 last:border-0 last:pb-0">
                   <div>
@@ -167,8 +161,8 @@ export default function Pricing() {
                   <div className="font-display text-xl font-black text-primary whitespace-nowrap">{addon.price}</div>
                 </div>
               ))}
-              <div className="bg-blue-50 border border-blue-100 rounded-xl p-4 text-sm text-blue-600 text-center">
-                💬 {get('pricing.addonsNote')}
+              <div className="bg-zinc-100 border border-zinc-200 rounded-xl p-4 text-sm text-zinc-600 text-center">
+                {get('pricing.addonsNote')}
               </div>
             </div>
           )}
