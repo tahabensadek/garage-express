@@ -359,11 +359,11 @@ export default function EpoxyGaragePage({ params }: { params: { locale: string }
               </a>
             </div>
             <a href="#soumission"
-              className="hidden sm:flex items-center gap-2 bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold px-4 py-2 rounded-xl text-sm transition-all">
+              className="hidden sm:flex items-center gap-2 btn-ghost px-4 py-2 font-semibold text-sm transition-all">
               {c.ctaPrimary}
             </a>
             <a href="tel:4508001570" onClick={trackCall}
-              className="flex items-center gap-2 bg-primary hover:bg-red-700 text-white font-bold px-5 py-2.5 rounded-xl text-sm transition-all">
+              className="flex items-center gap-2 btn-primary px-5 py-2.5 text-sm transition-all">
               <Phone weight="duotone" size={16} />
               {c.ctaPhone}
             </a>
@@ -393,7 +393,7 @@ export default function EpoxyGaragePage({ params }: { params: { locale: string }
       {/* ─────────── Hero ─────────── */}
       <section className="relative min-h-[92vh] flex items-center overflow-hidden">
         <div className="absolute inset-0">
-          <Image src="/images/hero-car3.png" alt="Époxy garage Montréal, Rive-Sud & Laval — Garage Express" fill className="object-cover" priority />
+          <Image src="/images/garage-bright.png" alt="Époxy garage Montréal, Rive-Sud & Laval — Garage Express" fill className="object-cover" priority />
           <div className="absolute inset-0 bg-gradient-to-r from-dark/97 via-dark/90 to-dark/50" />
           <div className="absolute inset-0 bg-gradient-to-t from-dark via-dark/20 to-transparent" />
         </div>
@@ -408,7 +408,7 @@ export default function EpoxyGaragePage({ params }: { params: { locale: string }
             </motion.div>
 
             <motion.h1
-              className="font-display text-6xl sm:text-7xl lg:text-8xl font-black text-white uppercase leading-none mb-5"
+              className="font-display text-5xl sm:text-6xl lg:text-7xl font-black text-white uppercase tracking-tight leading-[0.95] mb-5"
               initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.55, delay: 0.08 }}
             >
               {c.heroTitle}
@@ -425,7 +425,7 @@ export default function EpoxyGaragePage({ params }: { params: { locale: string }
               className="flex items-center gap-2 mb-8"
               initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.5, delay: 0.24 }}
             >
-              {[...Array(5)].map((_, i) => <Star key={i} weight="fill" size={16} color="#DC2626" />)}
+              {[...Array(5)].map((_, i) => <Star key={i} weight="fill" size={16} color="#F59E0B" />)}
               <span className="text-white/55 text-sm ml-1">127+ garages transformés · 5★ Google</span>
             </motion.div>
 
@@ -445,12 +445,12 @@ export default function EpoxyGaragePage({ params }: { params: { locale: string }
                     placeholder={c.heroFormPhone}
                     value={heroPhone}
                     onChange={e => setHeroPhone(e.target.value)}
-                    className="flex-1 bg-white/10 border border-white/20 text-white placeholder-white/40 rounded-xl px-4 py-3.5 text-sm focus:outline-none focus:border-white/40 focus:bg-white/15 transition-all"
+                    className="flex-1 bg-white/10 border border-white/20 text-white placeholder-white/40 rounded-full px-5 py-3.5 text-sm focus:outline-none focus:border-white/40 focus:bg-white/15 transition-all"
                   />
                   <button
                     type="submit"
                     disabled={heroLoading}
-                    className="group relative overflow-hidden bg-primary hover:bg-red-700 disabled:opacity-70 text-white font-black px-6 py-3.5 rounded-xl text-sm transition-all shadow-2xl shadow-primary/40 btn-shimmer whitespace-nowrap"
+                    className="group relative overflow-hidden bg-primary hover:bg-red-700 disabled:opacity-70 text-white font-black px-6 py-3.5 rounded-xl text-sm transition-all shadow-2xl shadow-primary/40 whitespace-nowrap"
                   >
                     {heroLoading ? '...' : c.heroFormCta}
                   </button>
@@ -458,7 +458,7 @@ export default function EpoxyGaragePage({ params }: { params: { locale: string }
               )}
 
               <a href="tel:4508001570" onClick={trackCall}
-                className="bg-white/8 hover:bg-white/15 border border-white/20 text-white font-semibold px-8 py-4 rounded-xl text-base transition-all inline-flex items-center justify-center gap-2">
+                className="btn-ghost px-8 py-4 font-semibold text-base transition-all inline-flex items-center justify-center gap-2">
                 <Phone weight="duotone" size={20} color="#DC2626" />
                 {c.ctaPhone}
               </a>
@@ -516,7 +516,7 @@ export default function EpoxyGaragePage({ params }: { params: { locale: string }
                 ))}
               </div>
               <a href="#soumission"
-                className="mt-8 inline-flex items-center gap-2 bg-primary hover:bg-red-700 text-white font-black px-7 py-4 rounded-xl text-sm transition-all shadow-lg shadow-primary/20">
+                className="mt-8 inline-flex items-center gap-2 btn-primary px-7 py-4 text-sm transition-all shadow-lg shadow-primary/20">
                 {c.ctaPrimary}
                 <ArrowRight weight="bold" size={18} />
               </a>
@@ -534,7 +534,7 @@ export default function EpoxyGaragePage({ params }: { params: { locale: string }
               <div className="bg-gray-50 border border-gray-200 rounded-2xl p-5 relative">
                 <Quotes weight="duotone" size={32} color="rgba(220,38,38,0.12)" className="absolute top-4 right-4" />
                 <div className="flex gap-0.5 mb-3">
-                  {[...Array(5)].map((_, i) => <Star key={i} weight="fill" size={13} color="#DC2626" />)}
+                  {[...Array(5)].map((_, i) => <Star key={i} weight="fill" size={13} color="#F59E0B" />)}
                 </div>
                 <p className="text-gray-700 text-sm leading-relaxed mb-4 pr-6">
                   {locale === 'fr'
@@ -586,7 +586,7 @@ export default function EpoxyGaragePage({ params }: { params: { locale: string }
 
       {/* ─────────── Comparison table ─────────── */}
       <section className="py-20 bg-dark noise relative overflow-hidden">
-        <div className="orb-1 absolute -top-32 -right-32 w-96 h-96 rounded-full bg-primary/8 blur-3xl pointer-events-none" />
+        <div className="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-primary/8 blur-3xl pointer-events-none" />
         <div className="max-w-4xl mx-auto px-4 relative z-10">
           <motion.div className="text-center mb-12"
             initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }}
@@ -737,7 +737,7 @@ export default function EpoxyGaragePage({ params }: { params: { locale: string }
           {/* Inline CTA after pricing note */}
           <div className="text-center">
             <a href="#soumission"
-              className="inline-flex items-center gap-2 bg-primary hover:bg-red-700 text-white font-black px-8 py-4 rounded-xl text-sm transition-all shadow-lg shadow-primary/20">
+              className="inline-flex items-center gap-2 btn-primary px-8 py-4 text-sm transition-all shadow-lg shadow-primary/20">
               {c.pricingCtaInline}
               <ArrowRight weight="bold" size={18} />
             </a>
@@ -764,7 +764,7 @@ export default function EpoxyGaragePage({ params }: { params: { locale: string }
               >
                 <Quotes weight="duotone" size={40} color="rgba(220,38,38,0.1)" className="absolute top-5 right-5" />
                 <div className="flex gap-0.5 mb-4">
-                  {[...Array(r.stars)].map((_, j) => <Star key={j} weight="fill" size={15} color="#DC2626" />)}
+                  {[...Array(r.stars)].map((_, j) => <Star key={j} weight="fill" size={15} color="#F59E0B" />)}
                 </div>
                 <p className="text-gray-600 text-sm leading-relaxed mb-5">"{r.text}"</p>
                 <div className="flex items-center gap-3 border-t border-gray-100 pt-4">
@@ -793,7 +793,7 @@ export default function EpoxyGaragePage({ params }: { params: { locale: string }
           {/* Inline CTA after reviews */}
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
             <a href="#soumission"
-              className="inline-flex items-center gap-2 bg-primary hover:bg-red-700 text-white font-black px-8 py-4 rounded-xl text-sm transition-all shadow-lg shadow-primary/20">
+              className="inline-flex items-center gap-2 btn-primary px-8 py-4 text-sm transition-all shadow-lg shadow-primary/20">
               {c.reviewsCtaForm}
               <ArrowRight weight="bold" size={18} />
             </a>
@@ -847,7 +847,7 @@ export default function EpoxyGaragePage({ params }: { params: { locale: string }
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a href="#soumission"
-                className="inline-flex items-center justify-center gap-2 bg-primary hover:bg-red-700 text-white font-black px-8 py-4 rounded-xl text-sm transition-all">
+                className="inline-flex items-center justify-center gap-2 btn-primary px-8 py-4 text-sm transition-all">
                 {c.ctaPrimary} <ArrowRight weight="bold" size={18} />
               </a>
               <a href="tel:4508001570" onClick={trackCall}
@@ -862,7 +862,7 @@ export default function EpoxyGaragePage({ params }: { params: { locale: string }
 
       {/* ─────────── Zéro risque ─────────── */}
       <section className="py-16 bg-dark noise relative overflow-hidden">
-        <div className="orb-1 absolute -bottom-32 -left-32 w-96 h-96 rounded-full bg-primary/8 blur-3xl pointer-events-none" />
+        <div className="absolute -bottom-32 -left-32 w-96 h-96 rounded-full bg-primary/8 blur-3xl pointer-events-none" />
         <div className="max-w-5xl mx-auto px-4 relative z-10">
           <motion.h2
             className="font-display text-3xl sm:text-4xl font-black text-white uppercase text-center mb-8"

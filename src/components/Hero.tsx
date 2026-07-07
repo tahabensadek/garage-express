@@ -95,7 +95,7 @@ export default function Hero() {
       {/* Parallax background */}
       <motion.div className="absolute inset-0" style={{ y: imgY }}>
         <img
-          src="/images/hero-car3.png"
+          src="/images/hero-premium.png"
           alt="Garage avec plancher polyaspartique professionnel — Garage Express Montréal, Rive-Sud & Laval"
           className="w-full h-full object-cover scale-110"
           style={{ objectPosition: 'center center' }}

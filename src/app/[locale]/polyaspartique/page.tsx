@@ -290,10 +290,10 @@ export default function PolyaspartiquePage({ params }: { params: { locale: strin
               <a href="/fr/polyaspartique" className={`px-3 py-2 transition-colors ${locale === 'fr' ? 'bg-white text-dark' : 'text-white/50 hover:text-white hover:bg-white/10'}`}>FR</a>
               <a href="/en/polyaspartique" className={`px-3 py-2 transition-colors ${locale === 'en' ? 'bg-white text-dark' : 'text-white/50 hover:text-white hover:bg-white/10'}`}>EN</a>
             </div>
-            <a href="#soumission" className="hidden sm:flex items-center gap-2 bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold px-4 py-2 rounded-xl text-sm transition-all">
+            <a href="#soumission" className="hidden sm:flex items-center gap-2 btn-ghost px-4 py-2 font-semibold text-sm transition-all">
               {c.ctaPrimary}
             </a>
-            <a href="tel:4508001570" onClick={trackCall} className="flex items-center gap-2 bg-primary hover:bg-red-700 text-white font-bold px-5 py-2.5 rounded-xl text-sm transition-all">
+            <a href="tel:4508001570" onClick={trackCall} className="flex items-center gap-2 btn-primary px-5 py-2.5 text-sm transition-all">
               <Phone weight="duotone" size={16} />
               {c.ctaPhone}
             </a>
@@ -304,7 +304,7 @@ export default function PolyaspartiquePage({ params }: { params: { locale: strin
       {/* ── Hero ── */}
       <section className="relative min-h-[60vh] flex items-center overflow-hidden py-20">
         <div className="absolute inset-0">
-          <Image src="/images/hero-car3.png" alt="Plancher polyaspartique professionnel — Garage Express" fill className="object-cover" priority />
+          <Image src="/images/floor-macro.png" alt="Plancher polyaspartique professionnel — Garage Express" fill className="object-cover" priority />
           <div className="absolute inset-0 bg-gradient-to-r from-dark/97 via-dark/90 to-dark/60" />
           <div className="absolute inset-0 bg-gradient-to-t from-dark via-dark/20 to-transparent" />
         </div>
@@ -319,7 +319,7 @@ export default function PolyaspartiquePage({ params }: { params: { locale: strin
             </motion.span>
             <motion.h1
               initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.55, delay: 0.08 }}
-              className="font-display text-5xl sm:text-6xl lg:text-7xl font-black text-white uppercase leading-none mb-5"
+              className="font-display text-5xl sm:text-6xl lg:text-7xl font-black text-white uppercase tracking-tight leading-[0.95] mb-5"
             >
               {c.heroTitle}
               <span className="block text-gradient">{c.heroHighlight}</span>
@@ -334,10 +334,10 @@ export default function PolyaspartiquePage({ params }: { params: { locale: strin
               initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.24 }}
               className="flex flex-wrap gap-3"
             >
-              <a href="#soumission" className="bg-primary hover:bg-red-700 text-white font-black px-7 py-4 rounded-xl text-sm transition-all shadow-2xl shadow-primary/40">
+              <a href="#soumission" className="btn-primary px-7 py-4 text-sm transition-all shadow-2xl shadow-primary/40">
                 {c.ctaPrimary}
               </a>
-              <a href="tel:4508001570" onClick={trackCall} className="bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold px-7 py-4 rounded-xl text-sm transition-all inline-flex items-center gap-2">
+              <a href="tel:4508001570" onClick={trackCall} className="btn-ghost px-7 py-4 font-semibold text-sm transition-all inline-flex items-center gap-2">
                 <Phone weight="duotone" size={16} color="#DC2626" />
                 {c.ctaPhone}
               </a>
@@ -526,7 +526,7 @@ export default function PolyaspartiquePage({ params }: { params: { locale: strin
             <p className="text-white/60 text-sm text-center sm:text-left">
               {locale === 'fr' ? 'Comparaison — ' : 'Comparison — '}<strong className="text-white">{c.rtsVsEpoxy}</strong>
             </p>
-            <a href="#soumission" className="flex-shrink-0 bg-primary hover:bg-red-700 text-white font-black px-6 py-3 rounded-xl text-sm transition-all whitespace-nowrap">
+            <a href="#soumission" className="flex-shrink-0 btn-primary px-6 py-3 text-sm transition-all whitespace-nowrap">
               {c.ctaPrimary} →
             </a>
           </div>
