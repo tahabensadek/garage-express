@@ -1,4 +1,4 @@
-import { Archivo, Inter } from 'next/font/google'
+import { Archivo, Inter, Outfit, IBM_Plex_Mono } from 'next/font/google'
 
 export const archivo = Archivo({
   subsets: ['latin'],
@@ -14,3 +14,20 @@ export const inter = Inter({
 })
 
 export const fontClasses = `${archivo.variable} ${inter.variable}`
+
+// GPP division — identité typographique indépendante
+export const outfit = Outfit({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700', '800'],
+  variable: '--font-gpp',
+  display: 'swap',
+})
+
+export const plexMono = IBM_Plex_Mono({
+  subsets: ['latin'],
+  weight: ['400', '500'],
+  variable: '--font-gpp-mono',
+  display: 'swap',
+})
+
+export const gppFontClasses = `${outfit.variable} ${plexMono.variable}`

@@ -1,0 +1,55 @@
+/* GPP — styles scopés au microsite de la division industrielle */
+
+.gpp-scope ::selection {
+  background: #2447c5;
+  color: #f5f5f1;
+}
+
+/* Le CSS global met overflow-x:hidden sur html/body, ce qui casse
+   position:sticky (pin du hero). `clip` bloque le débordement horizontal
+   sans créer de conteneur de défilement. */
+html:has(body.gpp-scope) {
+  overflow-x: clip;
+}
+body.gpp-scope {
+  overflow-x: clip;
+}
+
+/* Grille technique de fond (papier de dessin) */
+.gpp-grid-bg {
+  background-image:
+    linear-gradient(rgba(22, 25, 30, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(22, 25, 30, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Duotone encre + outremer appliqué aux macros de planchers */
+.gpp-duotone {
+  position: relative;
+  overflow: hidden;
+}
+.gpp-duotone img {
+  filter: grayscale(1) contrast(1.06) brightness(1.02);
+}
+.gpp-duotone::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: #2447c5;
+  mix-blend-mode: multiply;
+  opacity: 0.16;
+  pointer-events: none;
+}
+
+/* Rail horizontal sans barre de défilement visible, aligné sur le
+   conteneur central (max-w-7xl) via max() */
+.gpp-rail {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  padding-left: max(1.25rem, calc((100vw - 80rem) / 2 + 2rem));
+  padding-right: max(1.25rem, calc((100vw - 80rem) / 2 + 2rem));
+  scroll-padding-left: max(1.25rem, calc((100vw - 80rem) / 2 + 2rem));
+}
+.gpp-rail::-webkit-scrollbar {
+  display: none;
+}
