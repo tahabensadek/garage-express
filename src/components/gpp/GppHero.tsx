@@ -81,13 +81,20 @@ function slabPaths(cy: number, t: number) {
 
 function SlabGroup({ layer, progress }: { layer: Layer; progress: MotionValue<number> }) {
   const y = useTransform(progress, layer.window, [-layer.explode, 0])
+  // L'annotation s'estompe pendant que sa couche descend (visible au paint
+  // initial, donc sans risque pour la capture pleine page)
+  const labelOpacity = useTransform(
+    progress,
+    layer.explode === 0 ? [0, 0.7] : layer.window,
+    [1, 0]
+  )
   const paths = slabPaths(layer.cy, layer.t)
   return (
     <motion.g style={{ y }}>
       <path d={paths.left} fill={layer.left} />
       <path d={paths.right} fill={layer.right} />
       <path d={paths.top} fill={layer.top} stroke="#16191E" strokeOpacity="0.14" strokeWidth="1" />
-      <g className="hidden lg:block">
+      <motion.g className="hidden lg:block" style={{ opacity: labelOpacity }}>
         <line
           x1={CX + W + 8} y1={layer.cy} x2={CX + W + 34} y2={layer.cy}
           stroke="#8E9088" strokeWidth="1"
@@ -104,7 +111,7 @@ function SlabGroup({ layer, progress }: { layer: Layer; progress: MotionValue<nu
         >
           {layer.spec}
         </text>
-      </g>
+      </motion.g>
     </motion.g>
   )
 }
