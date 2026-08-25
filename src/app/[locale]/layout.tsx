@@ -4,6 +4,7 @@ import { GoogleAnalytics } from '@next/third-parties/google'
 import Script from 'next/script'
 import LenisProvider from '@/components/LenisProvider'
 import { fontClasses } from '../fonts'
+import MetaPixel from '@/components/MetaPixel'
 
 const SITE_URL = 'https://garagexpress.ca'
 
@@ -200,6 +201,7 @@ export default function RootLayout({
       <body>
         {children}
         <LenisProvider />
+        <MetaPixel />
       </body>
       <GoogleAnalytics gaId="G-RF7B3D0RPS" />
       <Script async src="https://www.googletagmanager.com/gtag/js?id=AW-17940446235" strategy="afterInteractive" />
