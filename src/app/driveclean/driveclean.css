@@ -1,0 +1,133 @@
+/* DriveClean Pro — identité visuelle isolée du site Garage Express */
+
+.dc {
+  --dc-ink: #06121F;
+  --dc-ink-2: #0C1F33;
+  --dc-brand: #0EA5E9;
+  --dc-brand-dark: #0284C7;
+  --dc-accent: #22D3EE;
+  --dc-lime: #A3E635;
+
+  font-family: var(--font-body), Inter, system-ui, sans-serif;
+  background: #fff;
+  color: #0F172A;
+}
+
+.dc ::selection { background: var(--dc-brand); color: #fff; }
+
+.dc-display { font-family: var(--font-display), Archivo, system-ui, sans-serif; }
+
+.dc-title {
+  font-family: var(--font-display), Archivo, system-ui, sans-serif;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  line-height: 0.95;
+}
+
+.dc-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: 800;
+  border-radius: 9999px;
+  white-space: nowrap;
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dc-btn-primary {
+  background: var(--dc-brand);
+  color: #fff;
+  box-shadow: 0 10px 30px -8px rgba(14, 165, 233, 0.65);
+}
+.dc-btn-primary:hover:not(:disabled) {
+  background: var(--dc-brand-dark);
+  transform: translateY(-2px);
+}
+.dc-btn-primary:disabled { opacity: 0.35; box-shadow: none; cursor: not-allowed; }
+
+.dc-btn-ghost {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #fff;
+  backdrop-filter: blur(8px);
+}
+.dc-btn-ghost:hover { background: rgba(255, 255, 255, 0.12); }
+
+.dc-btn-soft {
+  background: #E2E8F0;
+  color: #0F172A;
+}
+.dc-btn-soft:hover { background: #CBD5E1; }
+
+/* .dc-btn impose display:inline-flex et l'emporte sur le `hidden` de Tailwind,
+   donc les boutons réservés au desktop passent par cette règle-ci. */
+.dc-desktop-only { display: none; }
+@media (min-width: 640px) {
+  .dc-desktop-only { display: inline-flex; }
+}
+
+.dc-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--dc-brand);
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+}
+.dc-eyebrow::before {
+  content: '';
+  display: block;
+  width: 2rem;
+  height: 1px;
+  background: var(--dc-brand);
+}
+.dc-eyebrow-center::after {
+  content: '';
+  display: block;
+  width: 2rem;
+  height: 1px;
+  background: var(--dc-brand);
+}
+
+.dc-gradient {
+  background: linear-gradient(110deg, var(--dc-accent), var(--dc-brand) 65%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.dc-card-lift { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+.dc-card-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 46px rgba(6, 18, 31, 0.12);
+}
+
+/* Trame d'eau très discrète sur les sections sombres */
+.dc-mesh {
+  background-image:
+    radial-gradient(60% 55% at 12% 0%, rgba(34, 211, 238, 0.16), transparent 70%),
+    radial-gradient(55% 60% at 92% 100%, rgba(14, 165, 233, 0.18), transparent 70%);
+}
+
+@keyframes dc-pulse-ring {
+  0% { transform: scale(0.9); opacity: 0.8; }
+  70% { transform: scale(1.9); opacity: 0; }
+  100% { opacity: 0; }
+}
+.dc-ping::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  background: currentColor;
+  animation: dc-pulse-ring 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dc-ping::after { animation: none; }
+  .dc-card-lift:hover { transform: none; }
+}
